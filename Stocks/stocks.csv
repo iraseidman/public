@@ -1,7 +1,7 @@
 Ticker,Company,Current Price,Price Change,Percent Change,52 Week High,52 Week Low,Market Cap,Volume
-CMG,"Chipotle Mexican Grill, Inc.",38.6,0.59,1.55,41.42,27.31,48828030976.0,9894900
-GDDY,GoDaddy Inc.,98.15,-5.15,-4.99,131.74,71.59,11903112192.0,1874700
-ETHO,Amplify Etho Climate Leadership U.S. ETF,79.65,0.57,0.72,83.93,63.95,,1900
-RFUTX,American Funds 2060 Trgt Dt Rtr R-6,21.94,0.08,0.37,23.27,19.3,,0
-DAL,"Delta Air Lines, Inc.",84.0,1.29,1.56,95.68,55.28,55264641024.0,3965200
-HD,"The Home Depot, Inc.",354.87,0.87,0.25,397.63,277.15,354107817984.0,3184300
+CMG,"Chipotle Mexican Grill, Inc.",38.65,0.05,0.13,41.42,27.31,48891285504.0,11398100
+GDDY,GoDaddy Inc.,100.62,2.47,2.52,129.12,71.59,12202660864.0,1395300
+ETHO,Amplify Etho Climate Leadership U.S. ETF,79.51,-0.14,-0.18,83.93,63.95,,1000
+RFUTX,American Funds 2060 Trgt Dt Rtr R-6,21.71,-0.23,-1.05,23.27,19.3,,0
+DAL,"Delta Air Lines, Inc.",83.38,-0.62,-0.74,95.68,55.28,54856732672.0,2612800
+HD,"The Home Depot, Inc.",356.79,1.92,0.54,397.63,277.15,356023697408.0,3465900
