@@ -1,60 +1,60 @@
 ﻿Person,Last Touch Point,Cadence,Time to Next Touch Point,Time Since,Var,Bday,Bday Var,Variance,Bday Flag
-Gene Seid,"Thursday, October 29, 2026",Quarterly,90,42,48,9-Dec,364,48,
-Yone,"Tuesday, November 10, 2026",Monthly,30,30,0,23-Oct,317,0,
-Joe Crawford,"Sunday, October 11, 2026",Annually,365,60,305,13-Dec,3,3,Happy birthday!!!
-Laura,"Thursday, June 18, 2026",Biannually,180,175,5,3-Feb,55,5,
-Zweigs,"Tuesday, December 1, 2026",Quarterly,90,9,81,28-Dec,18,18,Happy birthday!!!
-Tyler,"Thursday, December 3, 2026",Monthly,30,7,23,11-Apr,122,23,
-Betsey Craw,"Saturday, May 2, 2026",Annually,365,222,143,3-Jan,24,24,Happy birthday!!!
-Luke Malvey,"Thursday, November 5, 2026",Quarterly,90,35,55,9-Jan,30,30,Happy birthday!!!
-Goose,"Wednesday, October 21, 2026",Semi-annually,180,50,130,17-Jan,38,38,Happy birthday!!!
-Austin West,"Thursday, October 29, 2026",Quarterly,90,42,48,10-Nov,335,48,
-Le Mange,"Thursday, October 29, 2026",Quarterly,90,42,48,25-Jul,227,48,
-Tommy,"Thursday, October 29, 2026",Quarterly,90,42,48,29-Sep,293,48,
-Jelena,"Thursday, October 29, 2026",Quarterly,90,42,48,19-Feb,71,48,
-Johnny,"Monday, November 2, 2026",Quarterly,90,38,52,7-Nov,332,52,
-Jason Kant,"Monday, November 2, 2026",Quarterly,90,38,52,15-Jul,217,52,
-Aaron Cohen,"Sunday, February 1, 2026",Annually,365,312,53,,,53,
-Zach,"Wednesday, November 11, 2026",Quarterly,90,29,61,2-Feb,54,54,Happy birthday!!!
-Sarthak,"Thursday, November 5, 2026",Biannually,180,35,145,2-Feb,54,54,Happy birthday!!!
-Reuben,"Thursday, November 5, 2026",Quarterly,90,35,55,9-May,150,55,
-Katia,"Thursday, November 5, 2026",Quarterly,90,35,55,3-Oct,297,55,
-Niel,"Thursday, November 5, 2026",Quarterly,90,35,55,21-Jun,193,55,
-Tsunami,"Thursday, November 5, 2026",Quarterly,90,35,55,11-Aug,244,55,
-Lionel,"Sunday, November 8, 2026",Quarterly,90,32,58,31-Jul,233,58,
-Evan Sandy,"Friday, November 13, 2026",Quarterly,90,27,63,19-Mar,99,63,
-George,"Wednesday, August 19, 2026",Semi-annually,180,113,67,4-Nov,329,67,
-Natalie,"Saturday, July 11, 2026",Annually,365,152,213,18-Feb,70,70,Happy birthday!!!
-Amrouis,"Thursday, March 19, 2026",Annually,365,266,99,10-Apr,121,99,
-Gabe Seid,"Wednesday, March 25, 2026",Annually,365,260,105,,,105,
-Leah,"Sunday, September 27, 2026",Biannually,180,74,106,10-Aug,243,106,
-Noah Cohen,"Wednesday, April 1, 2026",Annually,365,253,112,,,112,
-Sasha Cohen,"Wednesday, April 1, 2026",Annually,365,253,112,10-Aug,243,112,
-Ivan,"Saturday, April 4, 2026",Annually,365,250,115,1-Aug,234,115,
-Brando,"Monday, April 6, 2026",Annually,365,248,117,19-May,160,117,
-Tony Sen,"Thursday, October 29, 2026",Semi-annually,180,42,138,,,138,
-Ann Craw,"Friday, May 1, 2026",Annually,365,223,142,,,142,
-Janeth,"Sunday, November 8, 2026",Semi-annually,180,32,148,4-May,145,145,Happy birthday!!!
-Leticia,"Thursday, November 5, 2026",Semi-annually,180,35,145,,,145,
-Andrea,"Sunday, November 8, 2026",Semi-annually,180,32,148,8-Oct,302,148,
-Cary,"Tuesday, November 10, 2026",Semi-annually,180,30,150,8-Nov,333,150,
-Jeannie Crawford,"Friday, June 5, 2026",Annually,365,188,177,10/24/26,318,177,
-Cide,"Wednesday, July 1, 2026",Annually,365,162,203,19-Jul,221,203,
-Billy Seid,"Tuesday, September 15, 2026",Annually,365,86,279,13-Jul,215,215,Happy birthday!!!
-Peter Seid,"Wednesday, July 29, 2026",Annually,365,134,231,29-Jul,231,231,
-Nick Crawford,"Wednesday, October 7, 2026",Annually,365,64,301,2-Aug,235,235,Happy birthday!!!
-Shar,"Tuesday, August 25, 2026",Annually,365,107,258,,,258,
-Christina Crawford,"Wednesday, August 26, 2026",Annually,365,106,259,,,259,
-Zoe Crawford,"Sunday, October 11, 2026",Annually,365,60,305,23-Sep,287,287,Happy birthday!!!
-Perry 4,"Thursday, October 8, 2026",Annually,365,63,302,,,302,
-Arthur Hold,"Friday, October 9, 2026",Annually,365,62,303,,,303,
-Connie Craw,"Friday, October 9, 2026",Annually,365,62,303,,,303,
-Peter Hold,"Friday, October 9, 2026",Annually,365,62,303,,,303,
-Theo Hold,"Friday, October 9, 2026",Annually,365,62,303,,,303,
-Victor Hold,"Friday, October 9, 2026",Annually,365,62,303,,,303,
-Walter Hold,"Friday, October 9, 2026",Annually,365,62,303,,,303,
-Joanna Col,"Wednesday, October 21, 2026",Semi-annually,365,50,315,,,315,
-Kate Seid,"Monday, October 26, 2026",Annually,365,45,320,24-Oct,318,318,Happy birthday!!!
-Isaac,"Tuesday, November 3, 2026",Annually,365,37,328,,,328,
-Chris Crawford,"Tuesday, November 3, 2026",Annually,365,37,328,,,328,
-Tru,"Sunday, November 8, 2026",Annually,365,32,333,,,333,
+Gene Seid,"Thursday, October 29, 2026",Quarterly,90,45,45,9-Dec,361,45,
+Yone,"Tuesday, November 10, 2026",Monthly,30,33,-3,23-Oct,314,-3,
+Joe Crawford,"Sunday, October 11, 2026",Annually,365,63,302,13-Dec,0,0,Happy birthday!!!
+Laura,"Thursday, June 18, 2026",Biannually,180,178,2,3-Feb,52,2,
+Zweigs,"Tuesday, December 1, 2026",Quarterly,90,12,78,28-Dec,15,15,Happy birthday!!!
+Tyler,"Thursday, December 3, 2026",Monthly,30,10,20,11-Apr,119,20,
+Betsey Craw,"Saturday, May 2, 2026",Annually,365,225,140,3-Jan,21,21,Happy birthday!!!
+Luke Malvey,"Thursday, November 5, 2026",Quarterly,90,38,52,9-Jan,27,27,Happy birthday!!!
+Goose,"Wednesday, October 21, 2026",Semi-annually,180,53,127,17-Jan,35,35,Happy birthday!!!
+Austin West,"Thursday, October 29, 2026",Quarterly,90,45,45,10-Nov,332,45,
+Le Mange,"Thursday, October 29, 2026",Quarterly,90,45,45,25-Jul,224,45,
+Tommy,"Thursday, October 29, 2026",Quarterly,90,45,45,29-Sep,290,45,
+Jelena,"Thursday, October 29, 2026",Quarterly,90,45,45,19-Feb,68,45,
+Johnny,"Monday, November 2, 2026",Quarterly,90,41,49,7-Nov,329,49,
+Jason Kant,"Monday, November 2, 2026",Quarterly,90,41,49,15-Jul,214,49,
+Aaron Cohen,"Sunday, February 1, 2026",Annually,365,315,50,,,50,
+Zach,"Wednesday, November 11, 2026",Quarterly,90,32,58,2-Feb,51,51,Happy birthday!!!
+Sarthak,"Thursday, November 5, 2026",Biannually,180,38,142,2-Feb,51,51,Happy birthday!!!
+Reuben,"Thursday, November 5, 2026",Quarterly,90,38,52,9-May,147,52,
+Katia,"Thursday, November 5, 2026",Quarterly,90,38,52,3-Oct,294,52,
+Niel,"Thursday, November 5, 2026",Quarterly,90,38,52,21-Jun,190,52,
+Tsunami,"Thursday, November 5, 2026",Quarterly,90,38,52,11-Aug,241,52,
+Lionel,"Sunday, November 8, 2026",Quarterly,90,35,55,31-Jul,230,55,
+Evan Sandy,"Friday, November 13, 2026",Quarterly,90,30,60,19-Mar,96,60,
+George,"Wednesday, August 19, 2026",Semi-annually,180,116,64,4-Nov,326,64,
+Natalie,"Saturday, July 11, 2026",Annually,365,155,210,18-Feb,67,67,Happy birthday!!!
+Amrouis,"Thursday, March 19, 2026",Annually,365,269,96,10-Apr,118,96,
+Gabe Seid,"Wednesday, March 25, 2026",Annually,365,263,102,,,102,
+Leah,"Sunday, September 27, 2026",Biannually,180,77,103,10-Aug,240,103,
+Noah Cohen,"Wednesday, April 1, 2026",Annually,365,256,109,,,109,
+Sasha Cohen,"Wednesday, April 1, 2026",Annually,365,256,109,10-Aug,240,109,
+Ivan,"Saturday, April 4, 2026",Annually,365,253,112,1-Aug,231,112,
+Brando,"Monday, April 6, 2026",Annually,365,251,114,19-May,157,114,
+Tony Sen,"Thursday, October 29, 2026",Semi-annually,180,45,135,,,135,
+Ann Craw,"Friday, May 1, 2026",Annually,365,226,139,,,139,
+Janeth,"Sunday, November 8, 2026",Semi-annually,180,35,145,4-May,142,142,Happy birthday!!!
+Leticia,"Thursday, November 5, 2026",Semi-annually,180,38,142,,,142,
+Andrea,"Sunday, November 8, 2026",Semi-annually,180,35,145,8-Oct,299,145,
+Cary,"Tuesday, November 10, 2026",Semi-annually,180,33,147,8-Nov,330,147,
+Jeannie Crawford,"Friday, June 5, 2026",Annually,365,191,174,10/24/26,315,174,
+Cide,"Wednesday, July 1, 2026",Annually,365,165,200,19-Jul,218,200,
+Billy Seid,"Tuesday, September 15, 2026",Annually,365,89,276,13-Jul,212,212,Happy birthday!!!
+Peter Seid,"Wednesday, July 29, 2026",Annually,365,137,228,29-Jul,228,228,
+Nick Crawford,"Wednesday, October 7, 2026",Annually,365,67,298,2-Aug,232,232,Happy birthday!!!
+Shar,"Tuesday, August 25, 2026",Annually,365,110,255,,,255,
+Christina Crawford,"Wednesday, August 26, 2026",Annually,365,109,256,,,256,
+Zoe Crawford,"Sunday, October 11, 2026",Annually,365,63,302,23-Sep,284,284,Happy birthday!!!
+Perry 4,"Thursday, October 8, 2026",Annually,365,66,299,,,299,
+Arthur Hold,"Friday, October 9, 2026",Annually,365,65,300,,,300,
+Connie Craw,"Friday, October 9, 2026",Annually,365,65,300,,,300,
+Peter Hold,"Friday, October 9, 2026",Annually,365,65,300,,,300,
+Theo Hold,"Friday, October 9, 2026",Annually,365,65,300,,,300,
+Victor Hold,"Friday, October 9, 2026",Annually,365,65,300,,,300,
+Walter Hold,"Friday, October 9, 2026",Annually,365,65,300,,,300,
+Joanna Col,"Wednesday, October 21, 2026",Semi-annually,365,53,312,,,312,
+Kate Seid,"Monday, October 26, 2026",Annually,365,48,317,24-Oct,315,315,Happy birthday!!!
+Isaac,"Tuesday, November 3, 2026",Annually,365,40,325,,,325,
+Chris Crawford,"Tuesday, November 3, 2026",Annually,365,40,325,,,325,
+Tru,"Sunday, November 8, 2026",Annually,365,35,330,,,330,
