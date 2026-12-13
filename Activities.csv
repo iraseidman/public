@@ -1,13 +1,17 @@
-﻿Activity,Last Touch Point,Cadence,Time to Next Touch Point,Time Since,Variance,Groups,,,,,,,
-Running,"Friday, November 14, 2025",Weekly,7,394,-387,,,,,,,,
-Harmonica,"Wednesday, November 19, 2025",Quarterly,90,389,-299,,,,,,,,
-Basketball,"Thursday, January 22, 2026",Monthly,30,325,-295,,,,,,,Weekly,7
-Ping pong,"Friday, January 23, 2026",Monthly,30,324,-294,,,,,,,Biweekly,14
-Pool,"Thursday, February 5, 2026",Monthly,30,311,-281,,,,,,,Monthly,30
-Yoga,"Friday, February 20, 2026",Monthly,30,296,-266,,,,,,,Quarterly,90
-Guitar,"Monday, April 13, 2026",Monthly,30,244,-214,,,,,,,Biannually,180
-Tennis,"Sunday, May 10, 2026",Weekly,7,217,-210,,,,,,,Annually,365
-Piano,"Sunday, May 10, 2026",Weekly,7,217,-210,,,,,,,,
-Hebrew,"Sunday, May 10, 2026",Monthly,30,217,-187,,,,,,,,
-Spritz,"Sunday, May 10, 2026",Monthly,30,217,-187,,,,,,,,
-Friz,"Sunday, April 12, 2026",Quarterly,90,245,-155,,,,,,,,
+﻿Activity,Last Touch Point,Cadence,Time to Next Touch Point,Time Since,Variance
+Running,"Friday, July 10, 2026",Weekly,7,156,-149
+Piano,"Tuesday, September 22, 2026",Weekly,7,82,-75
+Basketball,"Wednesday, September 9, 2026",Monthly,30,95,-65
+Ping pong,"Wednesday, October 7, 2026",Monthly,30,67,-37
+Tennis,"Tuesday, November 3, 2026",Weekly,7,40,-33
+French,"Sunday, October 25, 2026",Monthly,30,49,-19
+Chess,"Thursday, October 29, 2026",Monthly,30,45,-15
+Spanish,"Tuesday, November 3, 2026",Monthly,30,40,-10
+Yoga,"Tuesday, November 3, 2026",Monthly,30,40,-10
+Pool,"Tuesday, November 3, 2026",Monthly,30,40,-10
+Friz,"Friday, September 18, 2026",Quarterly,90,86,4
+Harmonica,"Tuesday, September 22, 2026",Quarterly,90,82,8
+Scrabble,"Thursday, November 26, 2026",Monthly,30,17,13
+Hebrew,"Thursday, November 26, 2026",Monthly,30,17,13
+Guitar,"Wednesday, December 2, 2026",Monthly,30,11,19
+Dutch,"Sunday, December 13, 2026",Monthly,30,0,30
